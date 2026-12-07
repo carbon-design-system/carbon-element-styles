@@ -8,6 +8,7 @@
 @use "../../utilities/cascade-layer";
 
 @use "../../elements/abbreviation";
+@use "../../elements/address";
 @use "../../elements/anchor";
 @use "../../elements/block-quotation";
 @use "../../elements/body";
@@ -16,6 +17,7 @@
 @use "../../elements/deleted-text";
 @use "../../elements/description-list";
 @use "../../elements/details";
+@use "../../elements/footer";
 @use "../../elements/heading-level-1";
 @use "../../elements/heading-level-2";
 @use "../../elements/heading-level-3";
@@ -40,6 +42,7 @@
 @mixin styles {
   @include cascade-layer.wrap {
     @include abbreviation.styles;
+    @include address.styles;
     @include anchor.styles;
     @include block-quotation.styles;
     @include body.styles;
@@ -48,6 +51,7 @@
     @include deleted-text.styles;
     @include description-list.styles;
     @include details.styles;
+    @include footer.styles;
     @include heading-level-1.styles;
     @include heading-level-2.styles;
     @include heading-level-3.styles;
