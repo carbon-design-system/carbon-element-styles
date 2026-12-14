@@ -38,7 +38,7 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "lint": "oxlint --deny-warnings",
-    "typecheck": "tsc -p docs",
+    "typecheck": "tsc -p .",
     "check": "npm run format:check && npm run lint && npm run typecheck",
     "test": "vitest --config vitest.config.ts",
     "test:postbuild": "vitest --config vitest.postbuild.config.ts"
