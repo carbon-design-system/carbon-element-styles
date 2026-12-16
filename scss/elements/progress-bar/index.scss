@@ -46,7 +46,7 @@ $-default-config: (
 
       & progress {
         appearance: none;
-        background-color: theme.$layer;
+        background-color: theme.$border-subtle;
         border: none;
         box-shadow: none;
         border-radius: border-radius.$border-radius-00;
@@ -62,7 +62,7 @@ $-default-config: (
       }
 
       & progress::-webkit-progress-bar {
-        background-color: theme.$layer;
+        background-color: theme.$border-subtle;
         block-size: inherit;
         border: none;
         box-shadow: none;
