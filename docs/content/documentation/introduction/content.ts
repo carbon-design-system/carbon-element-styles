@@ -17,12 +17,7 @@ const markdownContent = document.createElement(
 markdownContent.textContent = readme
   // remove same-document links
   .replaceAll(/\[(.+)\]\(#.+\)/g, "$1")
-  // remove github relative links
-  .replaceAll(
-    /\]\(\.\/(.+)\)/g,
-    "](https://github.com/carbon-design-system/carbon-element-styles/blob/main/$1)",
-  )
-  // remove banner srcs
+  // replace banner srcs
   .replaceAll("./docs/public/banner-dark.svg", bannerDark)
   .replaceAll("./docs/public/banner-light.svg", bannerLight);
 

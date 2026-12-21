@@ -10,5 +10,6 @@ import { NavigationItem } from "@/model/NavigationItem";
 export default new NavigationItem({
   id: "introduction",
   label: "Introduction",
+  order: 1,
   content: () => import("./content"),
 });

@@ -129,7 +129,8 @@ export class CdsEsDocsNavigation extends HTMLElement {
   #renderMenu() {
     const documentation = this.#items
       .find((i) => i.path === "documentation")
-      ?.children.map((item) => this.#renderItem(item));
+      ?.children.toSorted((a, b) => NavigationItem.compare(a.item, b.item))
+      .map((item) => this.#renderItem(item));
     const elements = this.#items
       .find((i) => i.path === "elements")
       ?.children.toSorted((a, b) => a.item.label.localeCompare(b.item.label))
