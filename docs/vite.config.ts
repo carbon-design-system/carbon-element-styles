@@ -13,6 +13,7 @@ import { carbonIcons } from "../tasks/plugins/vite-carbon-icons.ts";
 import { docsInventory } from "../tasks/plugins/vite-docs-inventory.ts";
 import { elementDemo } from "../tasks/plugins/vite-element-demo.ts";
 import { elementDemos } from "../tasks/plugins/vite-element-demos.ts";
+import { markdownLinks } from "../tasks/plugins/vite-markdown-links.ts";
 import { prependBanner } from "../tasks/plugins/vite-prepend-banner.ts";
 import { scssConfig } from "../tasks/plugins/vite-scss-config.ts";
 import { browserCompatibility } from "../tasks/plugins/vite-browser-compatibility.ts";
@@ -52,6 +53,7 @@ export const config: UserConfig = {
     scssDocs,
     elementDemo,
     elementDemos,
+    markdownLinks,
     prependBanner,
   ],
 };
