@@ -28,7 +28,7 @@ $-default-config: (
 /// @group tabs
 /// @param {Map} config [()]
 /// @param {Selector} config.selector ['[role="tablist"]']
-/// @param {'line' | 'contained' | 'content-swither | 'content-switcher--low-contrast'} config.kind ['line']
+/// @param {'line' | 'contained' | 'content-switcher' | 'content-switcher--low-contrast'} config.kind ['line']
 @mixin styles($config: $config) {
   $props: map.deep-merge($-default-config, $config);
 

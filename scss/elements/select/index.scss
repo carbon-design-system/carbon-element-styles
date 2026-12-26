@@ -26,7 +26,7 @@ $-default-config: (
 /// @group select
 /// @param {Map} config [()]
 /// @param {Selector} config.selector ['label:has(select)']
-/// @param {'block' | 'axis'} config.axis ['block']
+/// @param {'block' | 'inline'} config.axis ['block']
 @mixin styles($config: $config) {
   $props: map.deep-merge($-default-config, $config);
 

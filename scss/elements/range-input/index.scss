@@ -25,7 +25,7 @@ $-default-config: (
 /// @group range-input
 /// @param {Map} config [()]
 /// @param {Selector} config.selector ['label:has(input[type="range"])']
-/// @param {'block' | 'axis'} config.axis ['block']
+/// @param {'block' | 'inline'} config.axis ['block']
 @mixin styles($config: $config) {
   $props: map.deep-merge($-default-config, $config);
 

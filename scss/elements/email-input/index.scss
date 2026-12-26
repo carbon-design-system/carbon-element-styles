@@ -22,7 +22,7 @@ $-default-config: (
 /// @group email-input
 /// @param {Map} config [()]
 /// @param {Selector} config.selector ['label:has(input[type="email"])']
-/// @param {'block' | 'axis'} config.axis ['block']
+/// @param {'block' | 'inline'} config.axis ['block']
 @mixin styles($config: $config) {
   $props: map.deep-merge($-default-config, $config);
 
