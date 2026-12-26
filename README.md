@@ -5,7 +5,7 @@
 
 # @carbon/element-styles
 
-`@carbon/element-styles` is an experimental styling system for native HTML elements, relying on semantic, attribute-focused selectors instead of class names. There is no 1:1 parity between Carbon element styles and the core React and Web Component implementations of the Carbon Design System. It's use case is targeted more towards simple web pages and editorial content such as styling markdown documents.
+`@carbon/element-styles` is an experimental styling system for native HTML elements, relying on semantic, attribute-focused selectors instead of class names. There is no 1:1 parity between Carbon element styles and the core React and Web Component implementations of the Carbon Design System. Its use case is targeted more towards simple web pages and editorial content such as styling markdown documents.
 
 ## Getting started
 
@@ -51,9 +51,9 @@ To make use of individual elements, import them via `@use` and include their `st
 
 #### Emitting on custom selectors
 
-Every element has a default selector on which it's styles are emitted. You can configure this selector, but need to make sure the underlying HTML tag and semantics are kept.
+Every element has a default selector on which its styles are emitted. You can configure this selector, but need to make sure the underlying HTML tag and semantics are kept.
 
-The `button` element for example expects to be emitted on a `<button>` tag. By default, it's selector is simply `button`. If you only want to emit these styles on buttons that are explicitly of type button, you can do so via the `with` syntax of Sass or each time you include the mixin.
+The `button` element for example expects to be emitted on a `<button>` tag. By default, its selector is simply `button`. If you only want to emit these styles on buttons that are explicitly of type button, you can do so via the `with` syntax of Sass or each time you include the mixin.
 
 ```scss
 @use "@carbon/element-styles/scss/elements/button" with (
@@ -373,7 +373,7 @@ However, there is one exception to this: the tile element. Tiles are one of the 
 
 ### 2. Logical layouts
 
-Layout decisions that should be consistent across multiple elements are not the responsibility of those elements. Rather, their parent layout (page or zone) should control aspects like the size, density, and overall apperance.
+Layout decisions that should be consistent across multiple elements are not the responsibility of those elements. Rather, their parent layout (page or zone) should control aspects like the size, density, and overall appearance.
 
 ### 3. Feature foresight
 
